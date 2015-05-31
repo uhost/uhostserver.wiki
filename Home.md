@@ -14,6 +14,10 @@ wget https://raw.githubusercontent.com/uhost/uhostserver/master/installserver.sh
 
 sudo bash ./installserver.sh -n <site name>
 
+example
+
+sudo bash ./installserver.sh -n localtest.getuhost.org
+
 # Configure
 ## AWS
 
