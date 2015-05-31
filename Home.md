@@ -10,8 +10,46 @@ Create a new Ubuntu 14.04 server in the new VPC with the security group and acce
 
 Login to the server with the new key and run:
 
-wget 
+wget https://raw.githubusercontent.com/uhost/uhostserver/master/installserver.sh
 
+sudo bash ./installserver.sh -n <site name>
 
+# Configure
+## AWS
+
+Login to the server
+
+Edit /srv/uhostappserver/current/config/local.json
+
+````
+{
+  "Chef": {
+    "chef_server_url": "https://chef.localtest.getuhost.org"
+  },
+
+  "AWS": {
+    "awsAccessKey": "AWS_ACCESS_KEY_ID",
+    "awsSecretKey": "AWS_SECRET_ACCESS_KEY",
+    "route53": {
+      "domainname": "getuhost.org"
+      "hostedzoneid": "AWS_ROUTE53_ZONEID"
+    },
+    "ec2": {
+      "ImageId": "ami-67526757",
+      "SecurityGroupIds": ["AWS_SECURITY_GROUP"],
+      "SubnetId": "AWS_VPC_SUBNET",
+      "KeyName": "AWS_KEY"
+    }
+  },
+
+  "Email": {
+    "senderaddress": "mark@markcallen.com"
+  },
+
+  "DNS": {
+    "domainname": "getuhost.org"
+  }
+}
+````
 
 
