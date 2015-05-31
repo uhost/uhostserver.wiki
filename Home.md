@@ -25,7 +25,7 @@ Login to the server
 
 Edit /srv/uhostappserver/current/config/local.json
 
-``
+````
 {
   "Chef": {
     "chef_server_url": "https://chef.localtest.getuhost.org"
@@ -54,7 +54,7 @@ Edit /srv/uhostappserver/current/config/local.json
     "domainname": "getuhost.org"
   }
 }
-``
+````
 
 Restart uhostappserver
 
@@ -66,8 +66,8 @@ https://<site name>
 
 ## Create an account
 
-``
+````
 curl -k -X POST -d '{"username": "mark", "password": "admin", "firstname": "Mark", "lastname": "Allen", "email": "mark@markcallen.com"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/account
-``
+````
 
 
