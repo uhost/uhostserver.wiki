@@ -61,10 +61,19 @@ Restart uhostappserver
 
 sudo restart uhostappserver
 
+## Add site name to your DNS
+
+Add 
+````
+<site name>.domainname A <ip address>
+chef.<site name>.domainname CNAME <site name>.domainname
+````
+
 Verify its running at:
 
 ````
-https://<site name>
+https://<site name>.domainname
+https://chef.<site name>.domainname
 ````
 
 ## Create an account
@@ -108,5 +117,4 @@ curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: applicatio
 curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/status | python -mjson.tool
 
 Get the PublicIpAddress or PrivateIpAddress and login with the key
-
 
