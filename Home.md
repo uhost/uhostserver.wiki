@@ -10,13 +10,16 @@ Create a new Ubuntu 14.04 server in the new VPC with the security group and acce
 
 Login to the server with the new key and run:
 
+````
 wget https://raw.githubusercontent.com/uhost/uhostserver/master/installserver.sh
-
 sudo bash ./installserver.sh -n <site name>
+````
 
 example
 
+````
 sudo bash ./installserver.sh -n localtest.getuhost.org
+````
 
 # Configure
 ## AWS
