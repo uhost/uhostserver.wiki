@@ -123,3 +123,10 @@ curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: applicatio
 
 Get the PublicIpAddress or PrivateIpAddress and login with the key
 
+## Destroy a server
+
+````
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/destroy
+````
+
+Note: You'll have to clean up the DNS record in route53
