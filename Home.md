@@ -114,7 +114,9 @@ curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: applicatio
 
 ## Get the Status
 
+````
 curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/status | python -mjson.tool
+````
 
 Get the PublicIpAddress or PrivateIpAddress and login with the key
 
