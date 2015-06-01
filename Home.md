@@ -4,7 +4,7 @@ Create a new VPC using the VPC Wizard
 
 Create a new security group with global access to ssh, http and https
 
-Create a new ssh key.
+Create a new ssh key pair.
 
 Create a new Ubuntu 14.04 server in the new VPC with the security group and accessible using the new key, recommend using a m3.medium.
 
@@ -23,6 +23,8 @@ sudo bash ./installserver.sh -n localtest.getuhost.org
 
 # Configure
 ## AWS
+
+Create a new user in IAM with a new Access Key and Secret Key.  Requires full access to EC2 and Route53.
 
 Login to the server
 
