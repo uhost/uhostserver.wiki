@@ -28,7 +28,8 @@ Edit /srv/uhostappserver/current/config/local.json
 ````
 {
   "Chef": {
-    "chef_server_url": "https://chef.localtest.getuhost.org"
+    "chef_server_url": "https://chef.localtest.getuhost.org",
+    "validationpem": "chef/.chef/uhostadmin.pem"
   },
 
   "AWS": {
@@ -62,12 +63,50 @@ sudo restart uhostappserver
 
 Verify its running at:
 
+````
 https://<site name>
+````
 
 ## Create an account
 
 ````
 curl -k -X POST -d '{"username": "mark", "password": "admin", "firstname": "Mark", "lastname": "Allen", "email": "mark@markcallen.com"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/account
 ````
+
+## Create a project
+
+````
+curl -k -u mark:admin -X POST -d '{"name": "project1"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project
+````
+
+## Create a service
+
+````
+curl -k -u mark:admin -X POST -d '{"name": "service1", "role": "helios"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/service
+````
+
+## Create a platform
+
+````
+curl -k -u mark:admin -X POST -d '{"name": "platform1", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/platform
+````
+
+## Create a platform service
+
+````
+curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"$PLATFORM"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
+````
+
+## Create a server
+
+````
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/create
+````
+
+## Get the Status
+
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/status | python -mjson.tool
+
+Get the PublicIpAddress or PrivateIpAddress and login with the key
 
 
