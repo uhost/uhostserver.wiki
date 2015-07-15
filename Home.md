@@ -1,5 +1,8 @@
 # Install
 ## AWS
+
+Create a new user in IAM, saving the Access Key ID and Secret Access Key.  Grant that user AmazonVPCFullAccess and AmazonEC2FullAccess.
+
 Create a new VPC using the VPC Wizard
 
 Create a new security group with global access to ssh, http and https
