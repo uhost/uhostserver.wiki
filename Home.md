@@ -3,13 +3,14 @@
 
 Create a new user in IAM, saving the Access Key ID and Secret Access Key.  Grant that user AmazonVPCFullAccess and AmazonEC2FullAccess.
 
-Create a new VPC using the VPC Wizard
+Set environment variables for AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_DEFAULT_REGION.
 
-Create a new security group with global access to ssh, http and https
+Run the preinstall.sh script
 
-Create a new ssh key pair.
-
-Create a new Ubuntu 14.04 server in the new VPC with the security group and accessible using the new key, recommend using a m3.medium.
+````
+wget https://raw.githubusercontent.com/uhost/uhostserver/master/preinstall.sh
+./preinstall.sh -h uhostserver-new -n 10.4.0.0/28
+````
 
 Login to the server with the new key and run:
 
