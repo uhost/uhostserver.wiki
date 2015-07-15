@@ -136,3 +136,10 @@ curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: applicatio
 ````
 
 Note: You'll have to clean up the DNS record in route53
+
+#Chef
+## Setup
+
+Get the key for the uhostadmin user.
+
+
