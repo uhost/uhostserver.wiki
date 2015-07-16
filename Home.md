@@ -1,7 +1,7 @@
 # Install
 ## AWS
 
-Create a new user in IAM, saving the Access Key ID and Secret Access Key.  Grant that user AmazonVPCFullAccess and AmazonEC2FullAccess.
+Create a new user in IAM, saving the Access Key ID and Secret Access Key.  Grant that user AmazonVPCFullAccess, AmazonEC2FullAccess, AmazonRoute53DomainsFullAccess and AmazonRoute53FullAccess.
 
 Set environment variables for AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_DEFAULT_REGION.
 
@@ -25,10 +25,10 @@ example
 sudo bash ./installserver.sh -n localtest.getuhost.org
 ````
 
+Add the new server to DNS.
+
 # Configure
 ## AWS
-
-Create a new user in IAM with a new Access Key and Secret Key.  Requires full access to EC2 and Route53.
 
 Login to the server
 
