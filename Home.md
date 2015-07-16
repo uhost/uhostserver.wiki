@@ -1,7 +1,9 @@
 # Install
 ## AWS
 
-Create a new user in IAM, saving the Access Key ID and Secret Access Key.  Grant that user AmazonVPCFullAccess, AmazonEC2FullAccess, AmazonRoute53DomainsFullAccess and AmazonRoute53FullAccess.
+Create a new user in IAM, saving the Access Key ID and Secret Access Key.  
+
+Create two new roles one with AmazonVPCFullAccess and AmazonEC2FullAccess, the other with AmazonRoute53DomainsFullAccess and AmazonRoute53FullAccess.  Grant both these roles to the user.
 
 Set environment variables for AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_DEFAULT_REGION.
 
