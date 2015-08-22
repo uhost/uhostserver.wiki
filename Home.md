@@ -1,6 +1,8 @@
 # Install
 ## AWS
 
+Install AWS CLI (http://docs.aws.amazon.com/cli/latest/userguide/installing.html)
+
 Create a new user in IAM, saving the Access Key ID and Secret Access Key.  
 
 Create two new roles one with AmazonVPCFullAccess and AmazonEC2FullAccess, the other with AmazonRoute53DomainsFullAccess and AmazonRoute53FullAccess.  Grant both these roles to the user.
