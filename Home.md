@@ -9,11 +9,18 @@ Create two new roles one with AmazonVPCFullAccess and AmazonEC2FullAccess, the o
 
 Set environment variables for AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_DEFAULT_REGION.
 
+Get your preferred ami of type hvm from http://cloud-images.ubuntu.com/locator/ec2/
+
 Run the preinstall.sh script
 
 ````
 wget https://raw.githubusercontent.com/uhost/uhostserver/master/preinstall.sh
-./preinstall.sh -h uhostserver-new -n 10.4.0.0/28
+./preinstall.sh -h <name> -n <cidr> -a <ami>
+````
+
+example
+````
+./preinstall.sh -h uhostserver-new -n 10.4.0.0/28 -a ami-afd5c09f
 ````
 
 Login to the server with the new key and run:
