@@ -68,7 +68,7 @@ Edit /srv/uhostappserver/current/config/local.json
   },
 
   "Email": {
-    "senderaddress": "mark@markcallen.com"
+    "senderaddress": "<your email address>"
   },
 
   "DNS": {
