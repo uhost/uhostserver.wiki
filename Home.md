@@ -56,11 +56,11 @@ Edit /srv/uhostappserver/current/config/local.json
     "awsAccessKey": "AWS_ACCESS_KEY_ID",
     "awsSecretKey": "AWS_SECRET_ACCESS_KEY",
     "route53": {
-      "domainname": "getuhost.org"
+      "domainname": "<your domain in route53>"
       "hostedzoneid": "AWS_ROUTE53_ZONEID"
     },
     "ec2": {
-      "ImageId": "ami-67526757",
+      "ImageId": "<ami>",
       "SecurityGroupIds": ["AWS_SECURITY_GROUP"],
       "SubnetId": "AWS_VPC_SUBNET",
       "KeyName": "AWS_KEY"
@@ -72,7 +72,7 @@ Edit /srv/uhostappserver/current/config/local.json
   },
 
   "DNS": {
-    "domainname": "getuhost.org"
+    "domainname": "<your domain in route53>"
   }
 }
 ````
