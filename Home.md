@@ -114,10 +114,10 @@ cd uhostrepot
 Test
 
 ````
-knife node list
+knife role list
 ````
 
-Should return nothing which is expected.
+Should return the uhost role.
 
 ## Create an account
 
