@@ -96,6 +96,29 @@ https://<site name>.domainname
 https://chef.<site name>.domainname
 ````
 
+## Configure Chef
+
+Clone the starter uhost repo
+
+````
+git clone https://github.com/uhost/uhostrepo
+````
+
+Run setuprepo.sh
+
+````
+cd uhostrepot
+./setuprepo.sh -h <site name> -k <path to keyfile>
+````
+
+Test
+
+````
+knife node list
+````
+
+Should return nothing which is expected.
+
 ## Create an account
 
 ````
@@ -105,25 +128,25 @@ curl -k -X POST -d '{"username": "mark", "password": "admin", "firstname": "Mark
 ## Create a project
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "project1"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project
+curl -k -u mark:admin -X POST -d '{"name": "devops"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project
 ````
 
 ## Create a service
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "service1", "role": "helios"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/service
+curl -k -u mark:admin -X POST -d '{"name": "elkstack", "role": "uhostelkstack"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/service
 ````
 
 ## Create a platform
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "platform1", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/platform
+curl -k -u mark:admin -X POST -d '{"name": "aws-us-west-2", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/platform
 ````
 
 ## Create a platform service
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"$PLATFORM"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
+curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"${PLATFORM}"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
 ````
 
 ## Create a server
