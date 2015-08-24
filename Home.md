@@ -119,6 +119,27 @@ knife role list
 
 Should return the uhost role.
 
+Configure the uhost role
+
+````
+knife role edit uhost
+````
+
+Add the following default_attributes
+
+````
+  "default_attributes": {
+    "aws": {
+      "awsAccessKey": "AWS_ACCESS_KEY_ID",
+      "awsSecretKey": "AWS_SECRET_ACCESS_KEY",
+      "route53": {
+        "hostedzoneid": "AWS_ROUTE53_ZONEID"
+      }
+    }
+  },
+````
+
+
 ## Create an account
 
 ````
