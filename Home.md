@@ -20,7 +20,7 @@ wget https://raw.githubusercontent.com/uhost/uhostserver/master/preinstall.sh
 
 example
 ````
-./preinstall.sh -h uhostserver-new -n 10.4.0.0/24 -a ami-afd5c09f
+./preinstall.sh -h uhostserver-test -n 10.4.0.0/24 -a ami-27150617
 ````
 
 Login to the server with the new key and run:
