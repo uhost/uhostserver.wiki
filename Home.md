@@ -27,13 +27,13 @@ Login to the server with the new key and run:
 
 ````
 wget https://raw.githubusercontent.com/uhost/uhostserver/master/installserver.sh
-sudo bash ./installserver.sh -n <site name>
+sudo bash ./installserver.sh -n <site name> -o chef,api
 ````
 
 example
 
 ````
-sudo bash ./installserver.sh -n localtest.getuhost.org
+sudo bash ./installserver.sh -n localtest.getuhost.org -o chef,api
 ````
 
 Add the new server to DNS.
@@ -86,6 +86,7 @@ sudo restart uhostappserver
 Add 
 ````
 <site name>.domainname A <ip address>
+api.<site name>.domainname CNAME <site name>.domainname
 chef.<site name>.domainname CNAME <site name>.domainname
 ````
 
@@ -93,6 +94,7 @@ Verify its running at:
 
 ````
 https://<site name>.domainname
+https://api.<site name>.domainname
 https://chef.<site name>.domainname
 ````
 
