@@ -109,7 +109,7 @@ git clone https://github.com/uhost/uhostrepo
 Run setuprepo.sh
 
 ````
-cd uhostrepot
+cd uhostrepo
 ./setuprepo.sh -h <site name> -k <path to keyfile>
 ````
 
