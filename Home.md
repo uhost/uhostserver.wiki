@@ -150,43 +150,43 @@ Add the following default_attributes
 ## Create an account
 
 ````
-curl -k -X POST -d '{"username": "mark", "password": "admin", "firstname": "Mark", "lastname": "Allen", "email": "mark@markcallen.com"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/account
+curl -k -X POST -d '{"username": "mark", "password": "admin", "firstname": "Mark", "lastname": "Allen", "email": "mark@markcallen.com"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/account
 ````
 
 ## Create a project
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "devops"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project
+curl -k -u mark:admin -X POST -d '{"name": "devops"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/project
 ````
 
 ## Create a service
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "elkstack", "role": "uhostelkstack"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/service
+curl -k -u mark:admin -X POST -d '{"name": "elkstack", "role": "uhostelkstack"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/service
 ````
 
 ## Create a platform
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "aws-us-west-2", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/platform
+curl -k -u mark:admin -X POST -d '{"name": "aws-us-west-2", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/platform
 ````
 
 ## Create a platform service
 
 ````
-curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"${PLATFORM}"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
+curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"${PLATFORM}"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
 ````
 
 ## Create a server
 
 ````
-curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/create
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/create
 ````
 
 ## Get the Status
 
 ````
-curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/status | python -mjson.tool
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/status | python -mjson.tool
 ````
 
 Get the PublicIpAddress or PrivateIpAddress and login with the key
@@ -194,7 +194,7 @@ Get the PublicIpAddress or PrivateIpAddress and login with the key
 ## Destroy a server
 
 ````
-curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/destroy
+curl -k -u mark:admin -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/project/${PROJECT}/service/${SERVICE}/destroy
 ````
 
 Note: You'll have to clean up the DNS record in route53
