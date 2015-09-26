@@ -171,7 +171,7 @@ curl -k -u mark:admin -X POST -d '{"name": "elkstack", "role": "uhostelkstack"}'
 curl -k -u mark:admin -X POST -d '{"name": "aws-us-west-2", "provider": "aws"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/platform
 ````
 
-## Create a platform service
+## Create a project service for the platform
 
 ````
 curl -k -u mark:admin -X POST -d '{"name": "project1service1", "platformid": "'"${PLATFORM}"'"}' -H 'Accept: application/json' -H 'Content-type: application/json' https://api.localtest.getuhost.org/api/project/${PROJECT}/service/${SERVICE}
