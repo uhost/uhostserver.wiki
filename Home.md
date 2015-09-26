@@ -110,7 +110,12 @@ Run setuprepo.sh
 
 ````
 cd uhostrepo
-./setuprepo.sh -h <site name> -k <path to keyfile>
+./setuprepo.sh -h <chef site name> -k <path to keyfile>
+````
+
+Example
+````
+./setuprepo.sh -h chef.localtest.getuhost.org -k ../uhostserver/uhostserver-test.pem
 ````
 
 Test
